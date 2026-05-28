@@ -1,0 +1,46 @@
+@use "@/assets/style/variables" as *;
+
+*
+{
+  font-family: 'Formular-Light';
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; 
+  color: #111827;
+}
+
+h2, h3
+{
+  font-family: 'Formular-Bold';
+}
+
+main { background-color: #E5E7EB; }
+
+.title__style
+{
+  text-align: center;
+  font-size: 30px;
+  font-family: 'Formular-Bold';
+}
+
+.advantages, .quality, .reviews, .questions
+{
+  padding-bottom: 72px;
+}
+
+.container
+{
+  max-width: 1536px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 25px;
+}
+.g-flex
+{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+ul { list-style-type: none; }
+a { text-decoration: none; }
